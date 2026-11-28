@@ -1,0 +1,10 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.wav
+*.mp3
+*.webm
+*.log
+.DS_Store
